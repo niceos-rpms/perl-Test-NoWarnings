@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Test-NoWarnings-1.06.tar.gz",
+      "gost12": "44c751890f43ee2607817969316113931a1104402492f93b06a387b2e684c6c1",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Test-NoWarnings-1.06.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/H/HA/HAARG/Test-NoWarnings-1.06.tar.gz",
+      "sha256": "c2dc51143b7eb63231210e27df20d2c8393772e0a333547ec8b7a205ed62f737",
+      "size": 19445,
+      "token": "https://cpan.metacpan.org/authors/id/H/HA/HAARG/Test-NoWarnings-1.06.tar.gz",
+      "wanted": "Test-NoWarnings-1.06.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Test-NoWarnings",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.06-1",
+    "name": "perl-Test-NoWarnings",
+    "release": "1",
+    "version": "1.06"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Test-NoWarnings.spec",
+    "gost12": "dc3de432332bcb3a211c8cff7a33614c67211b8255e9612a60e75361404886d8",
+    "preprocessed_sha256": "143c0c7f1da27e0467885b1a146f8f6d97f8c60a815fe81015ca8ded9ccf7d93",
+    "sha256": "6f8fa0357d849d0da28e1e2fde5947410aa55fbb6764e8d924891436137d1fa4"
+  }
+}

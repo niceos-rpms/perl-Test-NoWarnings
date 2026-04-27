@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-test-nowarnings:perl-test-nowarnings:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(Devel::StackTrace)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Test::Builder) >= 0.86",
+      "perl(Test::Harness)",
+      "perl(Test::More) >= 0.47",
+      "perl(Test::Tester) >= 0.107",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(Test::Harness)",
+      "perl-Test-NoWarnings = 1.06-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Test-NoWarnings@1.06-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5b4ed25638ddbdcbe58a424aa46eb91f3831c3f8f2685ac5539374cb13644db3",
+  "metadata_format": 2,
+  "package_dir": "perl-Test-NoWarnings",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Test-NoWarnings.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Test-NoWarnings-1.06.tar.gz",
+        "gost12": "44c751890f43ee2607817969316113931a1104402492f93b06a387b2e684c6c1",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Test-NoWarnings-1.06.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/H/HA/HAARG/Test-NoWarnings-1.06.tar.gz",
+        "sha256": "c2dc51143b7eb63231210e27df20d2c8393772e0a333547ec8b7a205ed62f737",
+        "size": 19445,
+        "token": "https://cpan.metacpan.org/authors/id/H/HA/HAARG/Test-NoWarnings-1.06.tar.gz",
+        "wanted": "Test-NoWarnings-1.06.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.06-1",
+    "gost12": "dc3de432332bcb3a211c8cff7a33614c67211b8255e9612a60e75361404886d8",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "perl-Test-NoWarnings",
+    "preprocessed_sha256": "143c0c7f1da27e0467885b1a146f8f6d97f8c60a815fe81015ca8ded9ccf7d93",
+    "release": "1",
+    "sha256": "6f8fa0357d849d0da28e1e2fde5947410aa55fbb6764e8d924891436137d1fa4",
+    "summary": "Ensure no warnings were emitted during tests",
+    "url": "https://metacpan.org/release/Test-NoWarnings",
+    "version": "1.06"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

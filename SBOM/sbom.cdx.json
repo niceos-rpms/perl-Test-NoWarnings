@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-NoWarnings"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "perl-Test-NoWarnings",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-NoWarnings"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.06-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6f8fa0357d849d0da28e1e2fde5947410aa55fbb6764e8d924891436137d1fa4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5b4ed25638ddbdcbe58a424aa46eb91f3831c3f8f2685ac5539374cb13644db3"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-NoWarnings@1.06-1",
+      "type": "library",
+      "version": "1.06-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c2dc51143b7eb63231210e27df20d2c8393772e0a333547ec8b7a205ed62f737"
+        }
+      ],
+      "name": "Test-NoWarnings-1.06.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/H/HA/HAARG/Test-NoWarnings-1.06.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Test-NoWarnings-1.06.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-NoWarnings"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "perl-Test-NoWarnings",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-NoWarnings"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.06-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6f8fa0357d849d0da28e1e2fde5947410aa55fbb6764e8d924891436137d1fa4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5b4ed25638ddbdcbe58a424aa46eb91f3831c3f8f2685ac5539374cb13644db3"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-NoWarnings@1.06-1",
+      "type": "library",
+      "version": "1.06-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
